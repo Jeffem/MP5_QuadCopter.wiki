@@ -96,7 +96,7 @@ Changes
 
 This integration needs 15 files to be modified.
 
-1. options.h
+1.  options.h
 
 >   To have the choice between barometers, a second value is let to
 >   USE_BAROMETER_ALTITUDE
@@ -108,42 +108,42 @@ This integration needs 15 files to be modified.
 
 >   Other modifications are preparing the QuadCopter configuration.
 
-2. gain_variables.h
+1.  gain_variables.h
 
 >   ALTITUDE_GAINS_VARIABLE must be set to 1 to allow usage of library
 >   altitudeCntrlVariable which have the routine altitudeCntrl where
 >   calculate_sonar_height_above_ground() is called.
 
-3. Options_magnetometer.h
+1.  Options_magnetometer.h
 
 >   The magnetometer is defined and configured.
 
-4. Options_mavlink.h
+1.  Options_mavlink.h
 
 >   Mavlink is used as telemetry to check the behavior of the barometer.
 
-5. estAltitude.h
+1.  estAltitude.h
 
 >   As the MPL3115 gives directly the altitude, the udb_barometer_callback
 >   points on the altitude variable instead of the pressure.
 
-6. barometer.h
+1.  barometer.h
 
 >   Declaration of the modified udb_barometer_callback.
 
 >   Creation of MPL3115 init to initialize properly the MPL.
 
-7. mavlink.
+1.  mavlink.
 
 >   In the global position message, the parameters “alt” and “relative_alt” are
 >   replaced for testing absolute and relative barometer measurement.
 
-8. altitudeCntrlVariable.c
+1.  altitudeCntrlVariable.c
 
 >   Suppression of USE_SONAR condition to call
 >   calculate_sonar_height_above_ground().
 
-9. Navigate.c
+1.  Navigate.c
 
 >   The calibration of the altimeter(s) has no reason to be there. We can need
 >   altimetry without GPS.  
@@ -152,17 +152,17 @@ This integration needs 15 files to be modified.
 
 >   Altimeter(s) calibration will be done in libDCM.
 
-10. gpsParseCommon.c
+1.  gpsParseCommon.c
 
 >   Same reason than for navigate.c, the telemetry functions are called by
 >   calculate_sonar_height_above_ground() implemented in sonarCntrl.c.
 
-11. SonarCntrl.c
+1.  SonarCntrl.c
 
 >   Altitude computation are made by estAltitude() wich is called by
 >   calculate_sonar_height_above_ground().
 
-12. estAltitude.c
+1.  estAltitude.c
 
 >   To calibrate the MPL3115, a filter is used for a better estimation of the
 >   altitude 0.
@@ -182,7 +182,7 @@ This integration needs 15 files to be modified.
 >   And estAltitude gives the height above ground by substracting the
 >   barometer_altitude_gnd to the current barometer_altitude.
 
-13. libDCM.c
+1.  libDCM.c
 
 >   Instead of testing USE_BAROMETER_ALTITUDE with 1 to call the barometer, as
 >   the routine are identical for both barometers, the flag is tested positive.
@@ -190,7 +190,7 @@ This integration needs 15 files to be modified.
 >   The calibration is called during udb_heratbeat_callback while the
 >   calibrating phase is not completed.
 
-14. barometer.c
+1.  barometer.c
 
 >   First implementation of the MPL was done with delays between exchanges on
 >   the I2C.
@@ -210,7 +210,7 @@ This integration needs 15 files to be modified.
 
 >   The interruption service reset the OST.
 
-15. libUDB.c
+1.  libUDB.c
 
 >   Call I2C2_Reset at init.
 
@@ -220,8 +220,8 @@ Validation
 ==========
 
 The validation is realized “on the table” with a UDB5 spare PCB.
-![](media/ac42463088dff30f8644e3a36efd2269.jpg)
 
+![](media/ac42463088dff30f8644e3a36efd2269.jpg)
 
 The mezzanine PCB allows connecting the magnetometer, the barometer and the
 Lidar on the I2C bus. It has also the interface with a little XBee telemetry.
@@ -255,6 +255,7 @@ mG).
 ### Test with the GFM Ground Control Station at 40 Hz
 
 [CHART]
+=======
 
 [CHART]
 
