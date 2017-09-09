@@ -220,6 +220,7 @@ Validation
 ==========
 
 The validation is realized “on the table” with a UDB5 spare PCB.
+![](media/ac42463088dff30f8644e3a36efd2269.jpg)
 
 
 The mezzanine PCB allows connecting the magnetometer, the barometer and the
