@@ -254,10 +254,9 @@ mG).
 
 ### Test with the GFM Ground Control Station at 40 Hz
 
-[CHART]
-=======
+![](media/d63530753768d975029ad34e82e534e6.jpg)
 
-[CHART]
+![](media/bd20ed6a4548cb99835b292fc4d5025e.jpg)
 
 Conclusion
 ==========
