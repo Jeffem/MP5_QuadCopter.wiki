@@ -88,6 +88,8 @@ Purpose
 >   The external interrupt INT1 is used to trigger the UDB when the MPL3115 is
 >   ready to send an altitude measurement.
 
+![](media/03269aea7fbcb63c4399fca17d6fb0b6.jpg)
+
 N.B. : On the UDB5 PCB, INT1 is connected to RA12. Be careful of the other
 versions (UDB4 or AUAV3) to connect IN1 or IN2 properly.
 
