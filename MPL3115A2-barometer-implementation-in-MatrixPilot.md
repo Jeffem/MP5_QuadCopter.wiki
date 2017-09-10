@@ -263,7 +263,6 @@ mG).
 Conclusion
 ==========
 
-It could be interesting to analysis more deeply the I2C exchanges with a
-protocol analyser.
+It could be interesting to analysis more deeply the I2C exchanges to see how increasing the 4 Hz rate to 6 Hz.
 
-Nevertheless every thing seems working fine.
+Every thing seems working fine.
