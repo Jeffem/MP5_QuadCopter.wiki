@@ -27,7 +27,7 @@ PPM Pulse Position Modulation
 
 PWM Pulse Width Modulation
 
-UDB U… D… Board
+UDB UAV Dev Board
 
 Introduction
 ============
