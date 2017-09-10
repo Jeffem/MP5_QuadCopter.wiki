@@ -11,7 +11,7 @@ Revision
 Glossary
 ========
 
-AUAV Antonov Unpiloted Aerial Vehicle
+AUAV Arsov RC Technology autopilot
 
 ESC Electronic Speed Controller
 
