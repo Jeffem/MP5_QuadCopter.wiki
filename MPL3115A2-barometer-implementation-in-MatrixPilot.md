@@ -1,12 +1,12 @@
 Revision
 ========
 
-| Version  | Auteur              | Date       | Motif    |
-|----------|---------------------|------------|----------|
-| Original | Guy-François Mesnil | 08/09/2017 | Creation |
-|          |                     |            |          |
-|          |                     |            |          |
-|          |                     |            |          |
+| Version  | Auteur              | Date       | Motif                   |
+|----------|---------------------|------------|-------------------------|
+| Original | Guy-François Mesnil | 08/09/2017 | Creation                |
+| Version1 | Guy-François Mesnil | 11/09/2017 | Upgrade to MPL rate 6Hz |
+|          |                     |            |                         |
+|          |                     |            |                         |
 
 Glossary
 ========
@@ -254,15 +254,44 @@ seems not constant.
 The magnetometer gives measurements inside the attended magnitude order (\<500
 mG).
 
-### Test with the GFM Ground Control Station at 40 Hz
+### Test with the GFM Ground Control Station with telemetry rate 40 Hz
 
 ![](media/d63530753768d975029ad34e82e534e6.jpg)
 
-![](media/bd20ed6a4548cb99835b292fc4d5025e.jpg)
+![](media/108e5021523d8c46b5654df70360fe8c.jpg)
 
-Conclusion
+Upgrade to 6Hz
+==============
+
+As the oversampling rate retained for the MPL is 32, which need 130 ms between
+data reads, the rate on the I2C bus could be increased up to 6Hz in case of use
+of this barometer.
+
+The get_data_from_I2C_sensors() routine is modified to receive the I2C rate as a
+parameter.
+
+This upgrade involve (mainly) files :
+
+1.  heartbeat.h  
+    Definition of a constant I2C_SENSOR_RATE, set to 6 (Hz)
+
+2.  libDCM  
+    Definition of the constant TICKS = PID_HZ/I2C_SENSOR_RATE.  
+    Parametrization of the get_data_from_I2C_sensors routine.  
+    Replacement of the constant in “hard” 40 by PID_HZ when it is judicious.  
+    The call to estAltitude() is reported in libDCM/udb_heartbeat_callback
+    instead of being called in sonarCntrl.
+
+3.  SonarCntrl  
+    Transfer of the estAltitude call to libDCM.
+
+### Test with the GFM Ground Control Station with telemetry rate 40 Hz
+
+![](media/03e9de0c7dfda18db8dbb50d48cd8126.jpg)
+
+CONCLUSION
 ==========
 
-It could be interesting to analysis more deeply the I2C exchanges to see how increasing the 4 Hz rate to 6 Hz.
-
-Every thing seems working fine.
+This upgrade gives a gain of 50% in the measurement rate for both magnetometer
+and barometer. A better noise rejection is waiting and must be verified in
+flight.
