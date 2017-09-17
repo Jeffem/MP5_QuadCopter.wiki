@@ -6,6 +6,7 @@ In a future version of MatrixPilot, it will be one of the four altitude sensors 
 # 2. Lidar Lite V3
 The LIDAR-Lite 3 Laser Rangefinder by Garmin is an essential, powerful, scalable and economical laser based measurement solution supporting a wide variety of applications (ex. drones, general robotics, industrial sensing and more). Measures distance, velocity and signal strength of cooperative and non cooperative targets at distances from zero to more than 40 meters. Offering the highest performance available in a single beam ranging sensor in its class.The new LIDAR-Lite has all of the same specifications as the legacy sensor:  Up to 40-meter range capability with 1cm resolution, small size, low power consumption and light weight
 It can be interfaced by I2C or PWM; this last option is chosen, with 10 µs per cm.
+![](media/Lidar_Diagram.jpg)
 
 # 3. MatrixPilot changes
 Two new constants are declared in options.h:
