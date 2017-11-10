@@ -66,7 +66,7 @@ moment, without taking into account any delays between measurements.
 
 If necessary, a more complex implementation can re-time the data by
 extrapolation of each of them using the estimated speed to synchronize all of
-them. This could be usefull in cas of important variation of the altitude and
+them. This could be usefull in case of important variation of the altitude and
 only in this case.
 
 In this document, altitude is often used instead of height, but the correct
