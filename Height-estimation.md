@@ -28,7 +28,7 @@ PWM Pulse Width Modulation
 
 UDB UAV Development Board
 
-Introduction
+# Introduction
 ============
 
 This document describes the principles of altitude data fusion implemented in
@@ -36,7 +36,7 @@ the QuadCopter version of MatrixPilot.
 
 Please excuse any lack of clarity due to my English.
 
-Altitude data fusion
+# Altitude data fusion
 ====================
 
 The goal of altitude data fusion is to evaluate the best altitude estimation, at
@@ -112,9 +112,9 @@ Validity is zeroed after a last test of confidence.
 | Barometer | 2          | \-4              | 10                    | 1                 |
 | GPS       | 1          | \-10             | 20                    | 0.5               |
 
-1.  Conclusion
+# Conclusion
 
-2.  Alpha/beta filter
+# Alpha/beta filter
 
 An **alpha beta filter** (also called alpha-beta filter, f-g filter or g-h
 filter) is a simplified form of observer for estimation, data smoothing and
