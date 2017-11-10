@@ -113,6 +113,10 @@ Validity is zeroed after a last test of confidence.
 | GPS       | 1          | \-10             | 20                    | 0.5               |
 
 # Conclusion
+This algorithm is used in my QuadCopter version of MatrixPilot under my own (Jeffem) responsability, without no approval from the team.
+This description gives a solution suitable for the SK450.
+It was tested at only very low altitude (less than 5 m) and without GPS.
+The parameters and logics must be adapted for each use case.
 
 # Alpha/beta filter
 
