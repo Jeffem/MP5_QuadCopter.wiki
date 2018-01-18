@@ -1,34 +1,3 @@
-Revision
-========
-
-| Version  | Auteur              | Date       | Motif                   |
-|----------|---------------------|------------|-------------------------|
-| Original | Guy-François Mesnil | 08/09/2017 | Creation                |
-| Version1 | Guy-François Mesnil | 11/09/2017 | Upgrade to MPL rate 6Hz |
-|          |                     |            |                         |
-|          |                     |            |                         |
-
-Glossary
-========
-
-AUAV Arsov RC Technology autopilot
-
-ESC Electronic Speed Controller
-
-GCS Ground Control Station
-
-GPS Global Positioning Satellites
-
-IMU Inertial Measurement Unit
-
-MP MatrixPilot
-
-PPM Pulse Position Modulation
-
-PWM Pulse Width Modulation
-
-UDB UAV Dev Board
-
 Introduction
 ============
 
